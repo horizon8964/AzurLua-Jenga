@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "date": "2026-11-28",
+  "module": "puzzle.jenga",
+  "version": "0.1.0",
+  "result": "PASS",
+  "tests": [
+    "mouse-only placement",
+    "page exit and disable restoration",
+    "foreign parameter preservation",
+    "user manual click success test"
+  ],
+  "client_scope": "Chinese client; other game versions and regions not independently verified",
+  "package_scope": "Standalone optional module, no game assets, account data or runtime configuration"
+}
